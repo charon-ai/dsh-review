@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Review mode",
+    "description": "Turn on Review mode beside the permission selector, drag course slides, PDFs, Word files or past exams straight into the composer (or @-mention them or write a path), add a sentence of requirements and press Enter: you get a chapter-by-chapter review summary that cites source pages, plus a practice paper that mirrors the uploaded exam's question types, count, difficulty and style (or uses common final-exam types when no exam is uploaded) with answers and a marking scheme. Both come as docx and pdf under 复习资料/<subject>/ in the workspace. Drop several files at once; the desktop app also accepts a whole folder. The switch is per session, off by default and applies only to the next message that carries materials; it resets by itself when that turn ends. If the next message carries no readable materials, nothing is generated, a one-line notice appears and the switch stays on."
+  }
+}
