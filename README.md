@@ -4,11 +4,13 @@
 
 ## 安装
 
-需要 DeepSeek Harness（DSH）0.3.x，已在 0.3.0-rc.4 验证。仓库地址：<https://github.com/charon-ai/dsh-review>。
+需要 DeepSeek Harness（DSH）0.3.0-rc.4 及以上、0.5 之前；1.0.1 已在 0.4.0-rc.1 上验证。仓库地址：<https://github.com/charon-ai/dsh-review>。
 
 - **从 GitHub 安装**：DSH → 插件页 → 添加/安装组合包，填入 `github:charon-ai/dsh-review`；也可以让 Agent 调用 `plugin_manager`：`action: install_bundle`，`target: github:charon-ai/dsh-review`。装好后重启或刷新 DSH。
 - **本地目录安装**：下载本仓库 ZIP 并解压，在插件页选择解压出来的 `dsh-review` 文件夹（或把 `install_bundle` 的 `target` 填成它的绝对路径）。
 - 安装并启用后，输入框工具行里权限选择器的右侧会出现「复习模式」开关。
+
+> 已经装过旧版 1.0.0？它只声明支持 DSH 0.3，在 0.4 上会被版本要求拦下。先卸载旧版 `dsh-review`，再按上面的任一方式安装 1.0.1，装好后重启 DSH（或刷新页面）。
 
 ## 用法
 
@@ -47,3 +49,11 @@
 ## 许可
 
 MIT License，见 [LICENSE](LICENSE)。
+
+## 更新日志
+
+### 1.0.1
+
+- 兼容 DSH 0.4.0-rc.1：`engines.dsh` 放宽为 `>=0.3.0-rc.4 <0.5.0-0`，0.3 用户不受影响。
+- 按 0.4.0-rc.1 的宿主/客户端接口复核：命令注册、会话投影、`agent/pre-step`、composer 插槽与 `remote.commands` 调用仍保持兼容。
+- 新增插件清单兼容性测试 `tests/compat.test.mjs`。

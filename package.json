@@ -1,6 +1,6 @@
 {
   "name": "dsh-review",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "复习模式：把课件/真题拖进输入框或 @ 引用，生成复习总结文档和仿照真题的模拟卷。",
   "license": "MIT",
@@ -22,11 +22,11 @@
   ],
   "type": "module",
   "scripts": {
-    "test": "node --test tests/logic.test.mjs tests/apply.test.mjs tests/client.test.mjs"
+    "test": "node --test tests/logic.test.mjs tests/apply.test.mjs tests/client.test.mjs tests/compat.test.mjs"
   },
   "engines": {
     "node": ">=20",
-    "dsh": "^0.3.0-rc.4"
+    "dsh": ">=0.3.0-rc.4 <0.5.0-0"
   },
   "exports": {
     ".": "./index.js",
